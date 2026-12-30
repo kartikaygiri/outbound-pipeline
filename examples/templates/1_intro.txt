@@ -1,0 +1,11 @@
+Subject: New clients at {{company}}
+
+Hi {{first_name}},
+
+At many staffing firms, the person who wins new clients is also the person running the business. When delivery gets busy, new business stops.
+
+I help firms keep that going: finding companies that fit, writing to the right person and booking the call.
+
+Is this something you're working on at {{company}}?
+
+{{sender_name}}

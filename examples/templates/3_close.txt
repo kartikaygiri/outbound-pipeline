@@ -1,0 +1,9 @@
+Subject: Should I close this out?
+
+Hi {{first_name}},
+
+I haven't heard back, so I'll assume the timing isn't right and stop here.
+
+If winning new clients becomes a priority for {{company}}, just reply and we can pick it up.
+
+{{sender_name}}

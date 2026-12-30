@@ -1,0 +1,9 @@
+Subject: A short list for {{company}}?
+
+Hi {{first_name}},
+
+Following up in case this got buried. I can put together a short list of companies that look like a fit, so you can judge the quality first.
+
+Would that be useful?
+
+{{sender_name}}

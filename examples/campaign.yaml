@@ -1,0 +1,33 @@
+# Sample campaign. Every person and company in this folder is made up.
+name: staffing_founders
+
+leads: leads.csv
+do_not_contact: do_not_contact.csv
+
+# Who is a good fit? Weights must add up to 100.
+icp:
+  titles: [Founder, Co-Founder, Owner, CEO, President, Managing Partner]
+  exclude_titles: [Vice President, Assistant]
+  industries: [Staffing, Recruiting]
+  headcount: [5, 200]
+  weights:
+    title: 45
+    industry: 35
+    headcount: 20
+min_score: 70
+
+# Added to the bottom of every message.
+sender:
+  name: Alex Morgan
+  company: Example Outbound Co
+  address: 100 Sample Street, Springfield
+  opt_out: Not relevant? Reply "no thanks" and I won't write again.
+
+# Days are counted from the start date. Weekends move to Monday.
+sequence:
+  - day: 0
+    template: templates/1_intro.txt
+  - day: 3
+    template: templates/2_follow_up.txt
+  - day: 10
+    template: templates/3_close.txt

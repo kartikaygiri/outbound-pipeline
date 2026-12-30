@@ -1,0 +1,13 @@
+__pycache__/
+*.egg-info/
+.venv/
+.pytest_cache/
+.ruff_cache/
+build/
+dist/
+
+# Real lead data and results never belong in the repository
+/data/
+/output/
+/campaigns/
+.env
